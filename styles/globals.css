@@ -1,0 +1,73 @@
+/* ============================================================
+   UniMate — global stylesheet.
+   Imports the design-system tokens verbatim, then wires the
+   next/font family over --font-sans and adds a couple of
+   runtime keyframes/utilities the primitives rely on.
+   ============================================================ */
+@import './tokens.css';
+@import './responsive.css';
+
+:root {
+  /* next/font injects --font-jakarta; keep the token fallback chain. */
+  --font-sans: var(--font-jakarta), ui-sans-serif, system-ui, -apple-system, 'Segoe UI',
+    sans-serif;
+  --font-display: var(--font-sans);
+}
+
+html,
+body {
+  min-height: 100%;
+}
+
+/* Button spinner (was injected inline in the prototype). */
+@keyframes umspin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Skeleton shimmer for loading states. */
+@keyframes umshimmer {
+  0% {
+    background-position: -468px 0;
+  }
+  100% {
+    background-position: 468px 0;
+  }
+}
+
+.um-skeleton {
+  background: linear-gradient(
+    90deg,
+    var(--ink-100) 0%,
+    var(--ink-150) 20%,
+    var(--ink-100) 40%
+  );
+  background-size: 800px 100%;
+  animation: umshimmer 1.3s linear infinite;
+  border-radius: var(--radius-sm);
+}
+
+/* Respect reduced-motion: no infinite shimmer / spin. */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}
+
+/* Visually-hidden helper for a11y labels. */
+.u-visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}

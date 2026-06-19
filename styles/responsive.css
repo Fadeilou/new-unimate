@@ -1,0 +1,158 @@
+/* ============================================================
+   UniMate — responsive layout utilities.
+   Mobile-first. Desktop breakpoint = 1024px. These give every
+   screen a consistent toolkit (inline styles can't do media
+   queries). Fine-grained DS visuals stay inline via tokens.
+   ============================================================ */
+
+/* Page width container — full-bleed on mobile, centred on desktop. */
+.um-container {
+  width: 100%;
+  max-width: 1140px;
+  margin: 0 auto;
+  padding-left: var(--space-4);
+  padding-right: var(--space-4);
+}
+
+/* Narrow column for the tunnel / forms (max readable width). */
+.um-container-narrow {
+  width: 100%;
+  max-width: 760px;
+  margin: 0 auto;
+  padding-left: var(--space-4);
+  padding-right: var(--space-4);
+}
+
+/* Visibility helpers. IMPORTANT: never put an inline `display` on an element
+   carrying these classes — inline styles beat stylesheet rules and would leave
+   it visible on the wrong breakpoint. Use the .um-flex* display helpers below
+   (or no inline display) instead. */
+.um-only-mobile {
+  display: revert;
+}
+.um-only-desktop {
+  display: none;
+}
+
+/* Breakpoint-scoped display helpers. Use these (instead of `um-only-*` + an
+   inline `display`) whenever a toggled element needs flex/inline-flex — they
+   bundle the display mode with the visibility toggle so nothing fights an
+   inline style. */
+.um-flex-desktop {
+  display: none;
+}
+.um-flex-mobile {
+  display: flex;
+}
+.um-iflex-mobile {
+  display: inline-flex;
+}
+@media (min-width: 1024px) {
+  .um-flex-desktop {
+    display: flex;
+  }
+  .um-flex-mobile {
+    display: none;
+  }
+  .um-iflex-mobile {
+    display: none;
+  }
+}
+
+/* Responsive grids: 1 column on mobile, N columns ≥1024px. */
+.um-grid {
+  display: grid;
+  gap: var(--space-4);
+}
+.um-grid-2,
+.um-grid-3,
+.um-grid-4 {
+  display: grid;
+  gap: var(--space-4);
+  grid-template-columns: 1fr;
+}
+
+/* Split layout: stacked on mobile, side-by-side on desktop. */
+.um-split,
+.um-split-detail {
+  display: grid;
+  gap: var(--space-6);
+  grid-template-columns: 1fr;
+}
+
+/* Sticky right rail (detail / checkout recap) — static on mobile. */
+.um-rail {
+  position: static;
+}
+
+@media (min-width: 1024px) {
+  .um-container {
+    padding-left: var(--space-9);
+    padding-right: var(--space-9);
+  }
+  .um-container-narrow {
+    padding-left: var(--space-9);
+    padding-right: var(--space-9);
+  }
+  .um-only-mobile {
+    display: none;
+  }
+  .um-only-desktop {
+    display: revert;
+  }
+  .um-grid-2 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .um-grid-3 {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .um-grid-4 {
+    grid-template-columns: repeat(4, 1fr);
+  }
+  .um-split {
+    grid-template-columns: 1.05fr 0.95fr;
+    gap: var(--space-9);
+    align-items: center;
+  }
+  .um-split-detail {
+    grid-template-columns: 1fr 360px;
+    align-items: start;
+  }
+  .um-rail {
+    position: sticky;
+    top: calc(var(--header-h) + var(--space-4));
+  }
+}
+
+/* Connected area body: stacked on mobile, sidebar + content row on desktop. */
+.um-app-body {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-height: 0;
+}
+@media (min-width: 1024px) {
+  .um-app-body {
+    flex-direction: row;
+    align-items: stretch;
+  }
+  /* The sidebar already constrains width, so inside the connected area a
+     centred .um-container would appear shoved right (sidebar offset) with a
+     big empty gutter. Make it fill the main column, left-aligned. */
+  .um-app-body .um-container {
+    max-width: none;
+    margin-left: 0;
+    margin-right: 0;
+    padding-left: var(--space-7);
+    padding-right: var(--space-7);
+  }
+}
+
+/* Hide native scrollbars on horizontal scrollers (mobile carousels). */
+.um-noscroll {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.um-noscroll::-webkit-scrollbar {
+  display: none;
+}

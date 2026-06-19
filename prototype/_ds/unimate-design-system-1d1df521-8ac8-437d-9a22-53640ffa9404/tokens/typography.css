@@ -1,0 +1,67 @@
+/* ============================================================
+   UniMate — Typography tokens
+   Mobile-first scale. Base 16px. Display uses tighter tracking;
+   body stays readable for bilingual (FR/PT) audiences.
+   ============================================================ */
+:root {
+  --font-sans: 'Plus Jakarta Sans', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-display: var(--font-sans);
+
+  /* Weights */
+  --fw-regular: 400; /* @kind other */
+  --fw-medium:  500; /* @kind other */
+  --fw-semibold:600; /* @kind other */
+  --fw-bold:    700; /* @kind other */
+  --fw-extra:   800; /* @kind other */
+
+  /* Type scale (mobile-first, px) */
+  --fs-display: 40px;  /* hero numbers, budget result */
+  --fs-h1: 30px;
+  --fs-h2: 24px;
+  --fs-h3: 20px;
+  --fs-title: 18px;    /* card titles */
+  --fs-body: 16px;     /* default body */
+  --fs-sm: 14px;       /* secondary */
+  --fs-xs: 13px;       /* captions */
+  --fs-2xs: 11px;      /* labels / overline */
+
+  /* Line heights */
+  --lh-tight: 1.1; /* @kind other */
+  --lh-snug: 1.25; /* @kind other */
+  --lh-normal: 1.45; /* @kind other */
+  --lh-relaxed: 1.6; /* @kind other */
+
+  /* Letter spacing */
+  --ls-tight: -0.02em; /* @kind other */
+  --ls-snug: -0.01em; /* @kind other */
+  --ls-normal: 0; /* @kind other */
+  --ls-wide: 0.04em; /* @kind other */
+  --ls-overline: 0.08em; /* @kind other */
+
+  /* Tabular figures for money / counts */
+  --feat-tabular: "tnum" 1, "lnum" 1; /* @kind other */
+}
+
+/* ---- Reusable type roles (optional helper classes) ---- */
+.u-display {
+  font-family: var(--font-display);
+  font-weight: var(--fw-extra);
+  font-size: var(--fs-display);
+  line-height: var(--lh-tight);
+  letter-spacing: var(--ls-tight);
+  color: var(--text-strong);
+}
+.u-h1 { font: var(--fw-bold) var(--fs-h1)/var(--lh-snug) var(--font-display); letter-spacing: var(--ls-tight); color: var(--text-strong); }
+.u-h2 { font: var(--fw-bold) var(--fs-h2)/var(--lh-snug) var(--font-display); letter-spacing: var(--ls-snug); color: var(--text-strong); }
+.u-h3 { font: var(--fw-semibold) var(--fs-h3)/var(--lh-snug) var(--font-display); letter-spacing: var(--ls-snug); color: var(--text-strong); }
+.u-title { font: var(--fw-semibold) var(--fs-title)/var(--lh-snug) var(--font-sans); color: var(--text-strong); }
+.u-body { font: var(--fw-regular) var(--fs-body)/var(--lh-normal) var(--font-sans); color: var(--text-body); }
+.u-sm { font: var(--fw-regular) var(--fs-sm)/var(--lh-normal) var(--font-sans); color: var(--text-body); }
+.u-caption { font: var(--fw-medium) var(--fs-xs)/var(--lh-normal) var(--font-sans); color: var(--text-muted); }
+.u-overline {
+  font: var(--fw-bold) var(--fs-2xs)/1 var(--font-sans);
+  letter-spacing: var(--ls-overline);
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+.u-amount { font-variant-numeric: tabular-nums lining-nums; font-feature-settings: var(--feat-tabular); }

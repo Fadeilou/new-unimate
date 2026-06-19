@@ -1,0 +1,124 @@
+/* ============================================================
+   UniMate — Color tokens
+   Derived from the UniMate wordmark: deep royal blue + warm orange.
+   Blue = trust, institutions, calm. Orange = energy, guidance, the
+   human "buddy" warmth. Neutrals are a cool slate for clean mobile UI.
+   ============================================================ */
+:root {
+  /* ---- Brand: Blue (primary) ---- */
+  --blue-950: #06205A;
+  --blue-900: #082C73;
+  --blue-800: #0C388D; /* wordmark / deep brand */
+  --blue-700: #0E3C9E; /* PRIMARY brand */
+  --blue-600: #1A4FBF;
+  --blue-500: #2E63D6;
+  --blue-400: #5C86E6;
+  --blue-300: #92ADF0;
+  --blue-200: #C3D2F8;
+  --blue-100: #DCE8FF;
+  --blue-50:  #EEF3FF;
+
+  /* ---- Brand: Orange (accent) ---- */
+  --orange-800: #B23C0A;
+  --orange-700: #C2410C;
+  --orange-600: #E4511E; /* deep accent */
+  --orange-500: #F06D15; /* ACCENT */
+  --orange-400: #FB8C3C;
+  --orange-300: #FCAA6E;
+  --orange-200: #FDCBA3;
+  --orange-100: #FFE7D1;
+  --orange-50:  #FFF4EA;
+
+  /* ---- Neutral: cool slate ---- */
+  --ink-950: #0A0F1A;
+  --ink-900: #0E1726;
+  --ink-800: #1B2436;
+  --ink-700: #2B3648;
+  --ink-600: #455064;
+  --ink-500: #5A6678;
+  --ink-400: #8893A4;
+  --ink-300: #C2C9D4;
+  --ink-200: #E2E7EE;
+  --ink-150: #E9EDF3;
+  --ink-100: #EFF2F6;
+  --ink-50:  #F7F9FC;
+  --white:   #FFFFFF;
+
+  /* ---- Semantic: status ---- */
+  --green-600: #157A4E;
+  --green-500: #1E8A5B; /* success / guarantee */
+  --green-100: #DCF3E7;
+  --green-50:  #ECF9F1;
+
+  --amber-600: #B07400;
+  --amber-500: #C98A00; /* warning */
+  --amber-100: #FBEFC9;
+  --amber-50:  #FDF7E3;
+
+  --red-600: #C03521;
+  --red-500: #D6422B; /* danger / refused */
+  --red-100: #FBDDD6;
+  --red-50:  #FDECE8;
+
+  /* ============================================================
+     Semantic aliases — reference THESE in components & screens
+     ============================================================ */
+  /* Brand */
+  --brand:          var(--blue-700);
+  --brand-strong:   var(--blue-800);
+  --brand-hover:    var(--blue-800);
+  --brand-active:   var(--blue-900);
+  --brand-subtle:   var(--blue-50);
+  --brand-subtle-2: var(--blue-100);
+  --accent:         var(--orange-500);
+  --accent-hover:   var(--orange-600);
+  --accent-active:  var(--orange-700);
+  --accent-subtle:  var(--orange-50);
+
+  /* Text */
+  --text-strong:   var(--ink-900);
+  --text-body:     var(--ink-700);
+  --text-muted:    var(--ink-500);
+  --text-faint:    var(--ink-400);
+  --text-inverse:  var(--white);
+  --text-brand:    var(--blue-700);
+  --text-on-brand: var(--white);
+  --text-accent:   var(--orange-600);
+  --text-link:     var(--blue-700);
+
+  /* Surfaces */
+  --surface-page:    var(--ink-50);
+  --surface-card:    var(--white);
+  --surface-raised:  var(--white);
+  --surface-sunken:  var(--ink-100);
+  --surface-brand:   var(--blue-700);
+  --surface-brand-deep: var(--blue-900);
+  --surface-inverse: var(--ink-900);
+
+  /* Borders */
+  --border-subtle:  var(--ink-150);
+  --border-default: var(--ink-200);
+  --border-strong:  var(--ink-300);
+  --border-brand:   var(--blue-200);
+
+  /* Status semantics */
+  --success:        var(--green-500);
+  --success-surface:var(--green-50);
+  --success-border: var(--green-100);
+  --warning:        var(--amber-500);
+  --warning-surface:var(--amber-50);
+  --warning-border: var(--amber-100);
+  --danger:         var(--red-500);
+  --danger-surface: var(--red-50);
+  --danger-border:  var(--red-100);
+  --info:           var(--blue-600);
+  --info-surface:   var(--blue-50);
+
+  /* Trust — the safety/guarantee promises (refund, escrow, 24/7) */
+  --trust:          var(--green-500);
+  --trust-surface:  var(--green-50);
+  --trust-ink:      var(--green-600);
+
+  /* Focus */
+  --focus-ring:     var(--blue-500);
+}

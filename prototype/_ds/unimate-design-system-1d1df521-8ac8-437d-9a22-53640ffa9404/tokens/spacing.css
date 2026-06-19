@@ -1,0 +1,61 @@
+/* ============================================================
+   UniMate — Spacing, radii, shadows, layout, motion
+   4px base grid. Soft elevation tuned for white cards on a light
+   slate page. Generous radii — friendly, modern, mobile.
+   ============================================================ */
+:root {
+  /* ---- Spacing (4px grid) ---- */
+  --space-0: 0;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-7: 32px;
+  --space-8: 40px;
+  --space-9: 48px;
+  --space-10: 64px;
+  --space-12: 80px;
+
+  /* ---- Radii ---- */
+  --radius-xs: 6px;
+  --radius-sm: 10px;
+  --radius-md: 14px;   /* default control / input */
+  --radius-lg: 18px;   /* cards */
+  --radius-xl: 24px;   /* sheets, hero cards */
+  --radius-2xl: 32px;
+  --radius-pill: 999px;
+
+  /* ---- Shadows (soft, cool-tinted) ---- */
+  --shadow-xs: 0 1px 2px rgba(14, 23, 38, 0.06);
+  --shadow-sm: 0 2px 6px rgba(14, 23, 38, 0.07);
+  --shadow-md: 0 6px 18px rgba(14, 23, 38, 0.08);
+  --shadow-lg: 0 14px 36px rgba(14, 23, 38, 0.12);
+  --shadow-xl: 0 24px 56px rgba(8, 44, 115, 0.18);
+  --shadow-brand: 0 12px 28px rgba(14, 60, 158, 0.28);
+  --shadow-accent: 0 10px 24px rgba(240, 109, 21, 0.30);
+
+  /* Focus ring */
+  --ring: 0 0 0 3px rgba(46, 99, 214, 0.35);
+  --ring-accent: 0 0 0 3px rgba(240, 109, 21, 0.32);
+
+  /* ---- Layout ---- */
+  --container-mobile: 430px;  /* design width for app screens */
+  --gutter: var(--space-4);
+  --header-h: 56px;
+  --tabbar-h: 64px;
+
+  /* ---- Motion ---- */
+  --ease-standard: cubic-bezier(0.2, 0, 0, 1); /* @kind other */
+  --ease-emphasized: cubic-bezier(0.2, 0, 0, 1.2); /* @kind other */
+  --ease-out: cubic-bezier(0, 0, 0.2, 1); /* @kind other */
+  --dur-fast: 120ms; /* @kind other */
+  --dur-base: 200ms; /* @kind other */
+  --dur-slow: 320ms; /* @kind other */
+
+  /* Brand gradient (from the U mark: blue → orange) */
+  --grad-brand: linear-gradient(135deg, var(--blue-700) 0%, var(--blue-600) 45%, var(--orange-500) 130%);
+  --grad-u: linear-gradient(150deg, var(--blue-700) 0%, var(--blue-800) 55%, var(--orange-500) 100%);
+  --grad-hero: linear-gradient(160deg, #0C388D 0%, #0E3C9E 55%, #1A4FBF 100%); /* @kind color */
+}

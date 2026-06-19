@@ -1,0 +1,282 @@
+/* ============================================================
+   UniMate — Color tokens
+   Derived from the UniMate wordmark: deep royal blue + warm orange.
+   Blue = trust, institutions, calm. Orange = energy, guidance, the
+   human "buddy" warmth. Neutrals are a cool slate for clean mobile UI.
+   ============================================================ */
+:root {
+  /* ---- Brand: Blue (primary) ---- */
+  --blue-950: #06205A;
+  --blue-900: #082C73;
+  --blue-800: #0C388D; /* wordmark / deep brand */
+  --blue-700: #0E3C9E; /* PRIMARY brand */
+  --blue-600: #1A4FBF;
+  --blue-500: #2E63D6;
+  --blue-400: #5C86E6;
+  --blue-300: #92ADF0;
+  --blue-200: #C3D2F8;
+  --blue-100: #DCE8FF;
+  --blue-50:  #EEF3FF;
+
+  /* ---- Brand: Orange (accent) ---- */
+  --orange-800: #B23C0A;
+  --orange-700: #C2410C;
+  --orange-600: #E4511E; /* deep accent */
+  --orange-500: #F06D15; /* ACCENT */
+  --orange-400: #FB8C3C;
+  --orange-300: #FCAA6E;
+  --orange-200: #FDCBA3;
+  --orange-100: #FFE7D1;
+  --orange-50:  #FFF4EA;
+
+  /* ---- Neutral: cool slate ---- */
+  --ink-950: #0A0F1A;
+  --ink-900: #0E1726;
+  --ink-800: #1B2436;
+  --ink-700: #2B3648;
+  --ink-600: #455064;
+  --ink-500: #5A6678;
+  --ink-400: #8893A4;
+  --ink-300: #C2C9D4;
+  --ink-200: #E2E7EE;
+  --ink-150: #E9EDF3;
+  --ink-100: #EFF2F6;
+  --ink-50:  #F7F9FC;
+  --white:   #FFFFFF;
+
+  /* ---- Semantic: status ---- */
+  --green-600: #157A4E;
+  --green-500: #1E8A5B; /* success / guarantee */
+  --green-100: #DCF3E7;
+  --green-50:  #ECF9F1;
+
+  --amber-600: #B07400;
+  --amber-500: #C98A00; /* warning */
+  --amber-100: #FBEFC9;
+  --amber-50:  #FDF7E3;
+
+  --red-600: #C03521;
+  --red-500: #D6422B; /* danger / refused */
+  --red-100: #FBDDD6;
+  --red-50:  #FDECE8;
+
+  /* ============================================================
+     Semantic aliases — reference THESE in components & screens
+     ============================================================ */
+  /* Brand */
+  --brand:          var(--blue-700);
+  --brand-strong:   var(--blue-800);
+  --brand-hover:    var(--blue-800);
+  --brand-active:   var(--blue-900);
+  --brand-subtle:   var(--blue-50);
+  --brand-subtle-2: var(--blue-100);
+  --accent:         var(--orange-500);
+  --accent-hover:   var(--orange-600);
+  --accent-active:  var(--orange-700);
+  --accent-subtle:  var(--orange-50);
+
+  /* Text */
+  --text-strong:   var(--ink-900);
+  --text-body:     var(--ink-700);
+  --text-muted:    var(--ink-500);
+  --text-faint:    var(--ink-400);
+  --text-inverse:  var(--white);
+  --text-brand:    var(--blue-700);
+  --text-on-brand: var(--white);
+  --text-accent:   var(--orange-600);
+  --text-link:     var(--blue-700);
+
+  /* Surfaces */
+  --surface-page:    var(--ink-50);
+  --surface-card:    var(--white);
+  --surface-raised:  var(--white);
+  --surface-sunken:  var(--ink-100);
+  --surface-brand:   var(--blue-700);
+  --surface-brand-deep: var(--blue-900);
+  --surface-inverse: var(--ink-900);
+
+  /* Borders */
+  --border-subtle:  var(--ink-150);
+  --border-default: var(--ink-200);
+  --border-strong:  var(--ink-300);
+  --border-brand:   var(--blue-200);
+
+  /* Status semantics */
+  --success:        var(--green-500);
+  --success-surface:var(--green-50);
+  --success-border: var(--green-100);
+  --warning:        var(--amber-500);
+  --warning-surface:var(--amber-50);
+  --warning-border: var(--amber-100);
+  --danger:         var(--red-500);
+  --danger-surface: var(--red-50);
+  --danger-border:  var(--red-100);
+  --info:           var(--blue-600);
+  --info-surface:   var(--blue-50);
+
+  /* Trust — the safety/guarantee promises (refund, escrow, 24/7) */
+  --trust:          var(--green-500);
+  --trust-surface:  var(--green-50);
+  --trust-ink:      var(--green-600);
+
+  /* Focus */
+  --focus-ring:     var(--blue-500);
+}
+/* ============================================================
+   UniMate — Typography tokens
+   Mobile-first scale. Base 16px. Display uses tighter tracking;
+   body stays readable for bilingual (FR/PT) audiences.
+   ============================================================ */
+:root {
+  --font-sans: 'Plus Jakarta Sans', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-display: var(--font-sans);
+
+  /* Weights */
+  --fw-regular: 400; /* @kind other */
+  --fw-medium:  500; /* @kind other */
+  --fw-semibold:600; /* @kind other */
+  --fw-bold:    700; /* @kind other */
+  --fw-extra:   800; /* @kind other */
+
+  /* Type scale (mobile-first, px) */
+  --fs-display: 40px;  /* hero numbers, budget result */
+  --fs-h1: 30px;
+  --fs-h2: 24px;
+  --fs-h3: 20px;
+  --fs-title: 18px;    /* card titles */
+  --fs-body: 16px;     /* default body */
+  --fs-sm: 14px;       /* secondary */
+  --fs-xs: 13px;       /* captions */
+  --fs-2xs: 11px;      /* labels / overline */
+
+  /* Line heights */
+  --lh-tight: 1.1; /* @kind other */
+  --lh-snug: 1.25; /* @kind other */
+  --lh-normal: 1.45; /* @kind other */
+  --lh-relaxed: 1.6; /* @kind other */
+
+  /* Letter spacing */
+  --ls-tight: -0.02em; /* @kind other */
+  --ls-snug: -0.01em; /* @kind other */
+  --ls-normal: 0; /* @kind other */
+  --ls-wide: 0.04em; /* @kind other */
+  --ls-overline: 0.08em; /* @kind other */
+
+  /* Tabular figures for money / counts */
+  --feat-tabular: "tnum" 1, "lnum" 1; /* @kind other */
+}
+
+/* ---- Reusable type roles (optional helper classes) ---- */
+.u-display {
+  font-family: var(--font-display);
+  font-weight: var(--fw-extra);
+  font-size: var(--fs-display);
+  line-height: var(--lh-tight);
+  letter-spacing: var(--ls-tight);
+  color: var(--text-strong);
+}
+.u-h1 { font: var(--fw-bold) var(--fs-h1)/var(--lh-snug) var(--font-display); letter-spacing: var(--ls-tight); color: var(--text-strong); }
+.u-h2 { font: var(--fw-bold) var(--fs-h2)/var(--lh-snug) var(--font-display); letter-spacing: var(--ls-snug); color: var(--text-strong); }
+.u-h3 { font: var(--fw-semibold) var(--fs-h3)/var(--lh-snug) var(--font-display); letter-spacing: var(--ls-snug); color: var(--text-strong); }
+.u-title { font: var(--fw-semibold) var(--fs-title)/var(--lh-snug) var(--font-sans); color: var(--text-strong); }
+.u-body { font: var(--fw-regular) var(--fs-body)/var(--lh-normal) var(--font-sans); color: var(--text-body); }
+.u-sm { font: var(--fw-regular) var(--fs-sm)/var(--lh-normal) var(--font-sans); color: var(--text-body); }
+.u-caption { font: var(--fw-medium) var(--fs-xs)/var(--lh-normal) var(--font-sans); color: var(--text-muted); }
+.u-overline {
+  font: var(--fw-bold) var(--fs-2xs)/1 var(--font-sans);
+  letter-spacing: var(--ls-overline);
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+.u-amount { font-variant-numeric: tabular-nums lining-nums; font-feature-settings: var(--feat-tabular); }
+/* ============================================================
+   UniMate — Spacing, radii, shadows, layout, motion
+   4px base grid. Soft elevation tuned for white cards on a light
+   slate page. Generous radii — friendly, modern, mobile.
+   ============================================================ */
+:root {
+  /* ---- Spacing (4px grid) ---- */
+  --space-0: 0;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-7: 32px;
+  --space-8: 40px;
+  --space-9: 48px;
+  --space-10: 64px;
+  --space-12: 80px;
+
+  /* ---- Radii ---- */
+  --radius-xs: 6px;
+  --radius-sm: 10px;
+  --radius-md: 14px;   /* default control / input */
+  --radius-lg: 18px;   /* cards */
+  --radius-xl: 24px;   /* sheets, hero cards */
+  --radius-2xl: 32px;
+  --radius-pill: 999px;
+
+  /* ---- Shadows (soft, cool-tinted) ---- */
+  --shadow-xs: 0 1px 2px rgba(14, 23, 38, 0.06);
+  --shadow-sm: 0 2px 6px rgba(14, 23, 38, 0.07);
+  --shadow-md: 0 6px 18px rgba(14, 23, 38, 0.08);
+  --shadow-lg: 0 14px 36px rgba(14, 23, 38, 0.12);
+  --shadow-xl: 0 24px 56px rgba(8, 44, 115, 0.18);
+  --shadow-brand: 0 12px 28px rgba(14, 60, 158, 0.28);
+  --shadow-accent: 0 10px 24px rgba(240, 109, 21, 0.30);
+
+  /* Focus ring */
+  --ring: 0 0 0 3px rgba(46, 99, 214, 0.35);
+  --ring-accent: 0 0 0 3px rgba(240, 109, 21, 0.32);
+
+  /* ---- Layout ---- */
+  --container-mobile: 430px;  /* design width for app screens */
+  --gutter: var(--space-4);
+  --header-h: 56px;
+  --tabbar-h: 64px;
+
+  /* ---- Motion ---- */
+  --ease-standard: cubic-bezier(0.2, 0, 0, 1); /* @kind other */
+  --ease-emphasized: cubic-bezier(0.2, 0, 0, 1.2); /* @kind other */
+  --ease-out: cubic-bezier(0, 0, 0.2, 1); /* @kind other */
+  --dur-fast: 120ms; /* @kind other */
+  --dur-base: 200ms; /* @kind other */
+  --dur-slow: 320ms; /* @kind other */
+
+  /* Brand gradient (from the U mark: blue → orange) */
+  --grad-brand: linear-gradient(135deg, var(--blue-700) 0%, var(--blue-600) 45%, var(--orange-500) 130%);
+  --grad-u: linear-gradient(150deg, var(--blue-700) 0%, var(--blue-800) 55%, var(--orange-500) 100%);
+  --grad-hero: linear-gradient(160deg, #0C388D 0%, #0E3C9E 55%, #1A4FBF 100%); /* @kind color */
+}
+/* ============================================================
+   UniMate — Base / reset
+   Minimal, mobile-first. Sets the page surface and default type.
+   ============================================================ */
+*, *::before, *::after { box-sizing: border-box; }
+* { margin: 0; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  font-family: var(--font-sans);
+  font-size: var(--fs-body);
+  line-height: var(--lh-normal);
+  color: var(--text-body);
+  background: var(--surface-page);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+h1, h2, h3, h4 { color: var(--text-strong); line-height: var(--lh-snug); }
+
+a { color: var(--text-link); text-decoration: none; }
+
+button, input, select, textarea { font: inherit; color: inherit; }
+
+img, svg, video { display: block; max-width: 100%; }
+
+:focus-visible { outline: none; box-shadow: var(--ring); }
+
+::selection { background: var(--blue-100); color: var(--blue-900); }

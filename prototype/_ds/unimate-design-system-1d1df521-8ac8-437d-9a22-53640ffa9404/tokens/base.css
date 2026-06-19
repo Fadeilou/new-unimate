@@ -1,0 +1,30 @@
+/* ============================================================
+   UniMate — Base / reset
+   Minimal, mobile-first. Sets the page surface and default type.
+   ============================================================ */
+*, *::before, *::after { box-sizing: border-box; }
+* { margin: 0; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  font-family: var(--font-sans);
+  font-size: var(--fs-body);
+  line-height: var(--lh-normal);
+  color: var(--text-body);
+  background: var(--surface-page);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+h1, h2, h3, h4 { color: var(--text-strong); line-height: var(--lh-snug); }
+
+a { color: var(--text-link); text-decoration: none; }
+
+button, input, select, textarea { font: inherit; color: inherit; }
+
+img, svg, video { display: block; max-width: 100%; }
+
+:focus-visible { outline: none; box-shadow: var(--ring); }
+
+::selection { background: var(--blue-100); color: var(--blue-900); }
